@@ -25,7 +25,7 @@ const OrderAdress = () => {
     setLoading(true);
     try {
       // create order
-      await axios.post('http://localhost:8086/api/orders', {
+      await axios.post('http://localhost:8082/api/orders', {
         userId: 1,
         restaurantId: restaurant.id,
         deliveryAddress: address,
@@ -34,7 +34,7 @@ const OrderAdress = () => {
 
       // create review
       if (rating > 0) {
-        await axios.post('http://localhost:8086/api/reviews', {
+        await axios.post('http://localhost:8084/api/reviews', {
           entityId: restaurant.id,
           type: 'RESTAURANT',
           userId: 1,

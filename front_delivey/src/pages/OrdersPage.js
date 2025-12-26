@@ -15,7 +15,7 @@ import {
   TextField,
 } from '@mui/material';
 
-const API_URL = 'http://localhost:8086/api/orders';
+const API_URL = 'http://localhost:8082/api/orders';
 const DELIVERY_API = 'http://localhost:8083/api/deliveries';
 
 const OrdersPage = () => {
